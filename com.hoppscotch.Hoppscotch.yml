@@ -62,8 +62,8 @@ modules:
 
     sources:
       - type: file
-        url: https://github.com/hoppscotch/releases/releases/download/v26.11.0-0/Hoppscotch_linux_x64.deb
-        sha256: 206e29283ee15d9022691d390faa1c45fc32a6adb52f9ba0eba81b1ca83ce014
+        url: https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_linux_x64.deb
+        sha256: 30edc2d6d152b57e33901ef22fc3e7a35bb57954fdbc04b0515e3874496e41fb
         dest-filename: hoppscotch.deb
       - type: file
         path: com.hoppscotch.Hoppscotch.metainfo.xml
